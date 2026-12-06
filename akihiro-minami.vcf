@@ -1,0 +1,13 @@
+BEGIN:VCARD
+VERSION:3.0
+N;CHARSET=UTF-8:南;晃広;;;
+FN;CHARSET=UTF-8:南 晃広
+X-PHONETIC-LAST-NAME:みなみ
+X-PHONETIC-FIRST-NAME:あきひろ
+ORG;CHARSET=UTF-8:みなみ歯科医院 / 株式会社ヴィータル
+TEL;TYPE=WORK,VOICE:0798-47-8111
+EMAIL;TYPE=WORK:373minami.dc@gmail.com
+EMAIL;TYPE=WORK:373vital.dc@gmail.com
+URL:https://minami-dentalclinic.com/
+URL:https://373minamidc.github.io/card/
+END:VCARD
